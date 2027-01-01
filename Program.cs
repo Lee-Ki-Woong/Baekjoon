@@ -6,7 +6,11 @@ public class Program
     {
         string input = Console.ReadLine();
 
-        Console.WriteLine(input + "??!");
+        int buddhistYear = int.Parse(input);
+        
+        int gregorianYear = buddhistYear - 543;
+
+        Console.WriteLine(gregorianYear);
 
         return 0;
     }
