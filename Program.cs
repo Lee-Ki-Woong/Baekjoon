@@ -10,9 +10,9 @@ public class Program
     {
         string input = Console.ReadLine();
 
-        if (string.IsNullOrWhiteSpace(input))
+        if (string.IsNullOrEmpty(input))
         {
-            Console.Error.WriteLine(NotEnoughNumbers);
+            Console.WriteLine(NotEnoughNumbers);
             return 1;
         }
 
@@ -40,7 +40,7 @@ public class Program
 
         try
         {
-            result = checked(firstNumber - secondNumber);
+            result = checked(firstNumber * secondNumber);
         }
         catch (OverflowException)
         {
