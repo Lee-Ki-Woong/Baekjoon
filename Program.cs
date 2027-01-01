@@ -36,11 +36,11 @@ public class Program
             return 1;
         }
 
-        int result;
+        double result;
 
         try
         {
-            result = checked(firstNumber * secondNumber);
+            result = checked((double)firstNumber / secondNumber);
         }
         catch (OverflowException)
         {
